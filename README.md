@@ -29,10 +29,6 @@ SPOTIFY_USER_ID=your_spotify_user_id
 OPENAI_API_KEY=your_openai_api_key
 ```
 
-3. **Run:**
-```bash
-./sync.sh
-```
 
 ## Usage
 
